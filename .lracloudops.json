@@ -1,0 +1,29 @@
+{
+  "name": "aws-devops-agent",
+  "description": "CLI agent using AI tool-use loop. 31 boto3 functions covering 24 AWS services. Ask in plain language, get real AWS data.",
+  "descriptionES": "Agente CLI con bucle de tool-use IA. 31 funciones boto3 cubriendo 24 servicios AWS. Pregunta en lenguaje natural, obtén datos reales de AWS.",
+  "status": "PoC",
+  "stats": {
+    "awsServices": 24,
+    "tools": 31,
+    "lines": 593,
+    "model": "AI tool-use"
+  },
+  "tags": ["Python", "Anthropic SDK", "boto3", "AWS", "tool-use"],
+  "features": [
+    "Natural language queries for 24 AWS services",
+    "Real tool-use loop — not scripted responses",
+    "EC2, S3, RDS, EKS, Lambda, IAM, CloudWatch and more",
+    "Security analysis — open ports, IAM key rotation",
+    "Cost Explorer integration",
+    "GuardDuty threat detection"
+  ],
+  "featuresES": [
+    "Consultas en lenguaje natural para 24 servicios AWS",
+    "Bucle de tool-use real — no respuestas con scripts",
+    "EC2, S3, RDS, EKS, Lambda, IAM, CloudWatch y más",
+    "Análisis de seguridad — puertos abiertos, rotación de claves IAM",
+    "Integración con Cost Explorer",
+    "Detección de amenazas con GuardDuty"
+  ]
+}
